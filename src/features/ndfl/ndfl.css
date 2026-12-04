@@ -1,0 +1,132 @@
+.calculator-nav {
+  display: flex;
+  gap: 12px;
+  padding-top: 20px;
+  flex-wrap: wrap;
+}
+.calculator-nav button[aria-pressed="true"] {
+  background: #246c4e;
+  color: #fff;
+}
+.tax-parameters {
+  padding: 24px;
+}
+.tax-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 20px 0;
+}
+.tax-fields small {
+  font-size: 12px;
+  color: #65766d;
+  margin-top: 8px;
+}
+.tax-fields small.error {
+  color: #b0483c;
+}
+.tax-switch {
+  max-width: 260px;
+}
+.tax-note {
+  font-size: 13px;
+  padding: 12px;
+  color: #65766d;
+}
+.tax-editors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+.tax-editor {
+  padding: 16px;
+  border: 1px solid #d8e1dc;
+  border-radius: 10px;
+}
+.tax-row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.tax-settings {
+  max-width: 100%;
+}
+.tax-settings summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 10px;
+  color: #246c4e;
+}
+.tax-settings button {
+  margin: 4px;
+}
+.tax-feature .section-heading {
+  padding: 0 0 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.tax-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+  gap: 16px;
+}
+.tax-cards h3 {
+  font-size: 15px;
+  margin: 16px;
+}
+.tax-cards .card-item {
+  grid-template-columns: 1fr;
+  gap: 5px;
+}
+.tax-cards strong {
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.tax-table {
+  table-layout: fixed;
+}
+.tax-table th:first-child {
+  width: 75px;
+}
+.tax-table td {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.tax-report {
+  padding: 24px;
+  margin-top: 20px;
+}
+.tax-report > p {
+  margin: 12px 0 20px;
+}
+.tax-disclaimer {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 24px 0 40px;
+}
+.tax-disclaimer p {
+  margin: 10px 0;
+}
+.tax-disclaimer a {
+  color: #246c4e;
+}
+.tax-feature input {
+  margin-top: 8px;
+}
+@media (max-width: 700px) {
+  .tax-fields {
+    grid-template-columns: 1fr;
+  }
+  .tax-parameters,
+  .tax-report {
+    padding: 16px;
+  }
+  .calculator-nav {
+    flex-direction: column;
+  }
+  .tax-cards {
+    grid-template-columns: 1fr;
+  }
+}
